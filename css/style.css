@@ -345,7 +345,7 @@ p{ margin: 0 0 14px; color: var(--muted); max-width: 70ch; }
 
 /* ---------- Sections ---------- */
 section{ padding: 28px 0; }
-section[id]{ scroll-margin-top: var(--header-offset); }
+section[id], #automatisation, #application-metier{ scroll-margin-top: var(--header-offset); }
 section:first-of-type{ padding-top: 26px; }
 .top + main{ padding-top: 22px; }
 .top + main > section:first-child{ padding-top: 0; }
