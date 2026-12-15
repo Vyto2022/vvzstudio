@@ -427,7 +427,7 @@ function initVVZSite() {
       });
 
       if (invalidFields.length) {
-        status.style.color = "#ff8a8a";
+        status.style.color = "var(--vvz-form-error, #ff8a8a)";
         status.style.opacity = "1";
         status.textContent = messages.summary;
         invalidFields[0].focus();
@@ -518,7 +518,7 @@ function initVVZSite() {
         redirectUrl.searchParams.set("source", "vvzstudio");
 
         // Небольшая задержка, чтобы пользователь успел увидеть, что отправка прошла
-        status.style.color = "#4CAF50"; // Зеленый цвет успеха
+        status.style.color = "var(--vvz-form-success, #4CAF50)"; // Зеленый цвет успеха
         status.textContent = leadId
           ? `Success! Lead ID: ${leadId}`
           : "Success! / Succès ! / Успешно!";
@@ -529,7 +529,7 @@ function initVVZSite() {
 
       } catch (error) {
         console.error("Submission error:", error);
-        status.style.color = "#ff4d4d";
+        status.style.color = "var(--vvz-form-error, #ff4d4d)";
         const responseField = error && error.field;
         const responseCode = error && error.errorCode;
         const field = responseField

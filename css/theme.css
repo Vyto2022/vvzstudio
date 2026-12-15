@@ -1,0 +1,193 @@
+/* Shared VVZ palette for the website and the integrated ERP presentation. */
+:root {
+  color-scheme: dark;
+  --vvz-canvas: #0b0d12;
+  --vvz-surface: #0f1320;
+  --vvz-raised: #181f30;
+  --vvz-text: #f1f4fc;
+  --vvz-muted: #b0bed3;
+  --vvz-border: #39455c;
+  --vvz-link: #a7bdff;
+  --vvz-purple: #ccb7ff;
+  --vvz-focus: #a7bdff;
+  --vvz-blue: #2a5cff;
+  --vvz-blue-strong: #1e4ad9;
+  --vvz-violet: #7c3aed;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --vvz-canvas: #f7f9fc;
+  --vvz-surface: #fff;
+  --vvz-raised: #edf2fb;
+  --vvz-text: #152038;
+  --vvz-muted: #46546b;
+  --vvz-border: #d3dded;
+  --vvz-link: #2148b3;
+  --vvz-purple: #6330ad;
+  --vvz-focus: #1e4ad9;
+  --vvz-form-error: #a62634;
+  --vvz-form-success: #16653d;
+}
+
+.vvz-theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 40px;
+  block-size: 40px;
+  flex: 0 0 auto;
+  padding: 0;
+  background: var(--vvz-raised);
+  color: var(--vvz-link);
+  border: 1px solid var(--vvz-border);
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.vvz-theme-toggle:hover {
+  border-color: var(--vvz-link);
+  color: var(--vvz-text);
+}
+
+.vvz-theme-toggle:focus-visible {
+  outline: 2px solid var(--vvz-focus);
+  outline-offset: 3px;
+}
+
+.vvz-theme-toggle svg { width: 20px; height: 20px; }
+.vvz-theme-toggle .vvz-theme-moon { display: none; }
+[data-theme="light"] .vvz-theme-toggle .vvz-theme-sun { display: none; }
+[data-theme="light"] .vvz-theme-toggle .vvz-theme-moon { display: block; }
+
+.vvz-theme-toggle--standalone {
+  display: grid;
+  margin: 0 0 14px auto;
+}
+
+.header-row--brand .navRight .vvz-theme-toggle { margin-inline-start: 4px; }
+header .top-inner > .vvz-theme-toggle, header .nav > .vvz-theme-toggle { margin-inline-start: 12px; }
+
+@media (max-width: 430px) {
+  .vvz-theme-toggle { inline-size: 36px; block-size: 36px; border-radius: 10px; }
+  .header-row--brand .navRight .vvz-theme-toggle { margin-inline-start: 0; }
+}
+
+/* Site surfaces use the original dark stylesheet as their default. */
+:root[data-theme="light"]:not([data-vvz-presentation]) {
+  --bg: var(--vvz-canvas);
+  --bg2: var(--vvz-raised);
+  --card: var(--vvz-surface);
+  --card2: var(--vvz-raised);
+  --line: var(--vvz-border);
+  --m: var(--vvz-text);
+  --muted: var(--vvz-muted);
+  --muted2: #526179;
+  --shadow: 0 18px 52px rgba(32, 54, 100, .15);
+  --shadow2: 0 8px 26px rgba(32, 54, 100, .10);
+}
+
+[data-theme="light"]:not([data-vvz-presentation]) body {
+  background: radial-gradient(800px 470px at 10% 0%, #e9f0ff, transparent 75%),
+    radial-gradient(780px 440px at 92% 6%, #f1ebff, transparent 80%), var(--bg);
+}
+
+[data-theme="light"] .navbar {
+  border-color: var(--line);
+  background: linear-gradient(135deg, #f8fbfff7, #f1f0fff2);
+  box-shadow: var(--shadow2);
+}
+
+[data-theme="light"] :is(.navlinks a, .langBtn, .langDropdown a) { color: var(--vvz-text); }
+[data-theme="light"] :is(.navlinks a:hover, .navlinks a:focus-visible, .langDropdown a:hover, .langDropdown a:focus-visible) {
+  background: var(--vvz-raised);
+  border-color: var(--line);
+  color: var(--vvz-link);
+}
+
+[data-theme="light"] .langDropdown {
+  background: var(--vvz-surface);
+  border-color: var(--line);
+}
+[data-theme="light"] .langTag { color: inherit; }
+[data-theme="light"] :is(.navlinks a[aria-current="page"], .navlinks a.is-active) { color: var(--vvz-link); }
+
+[data-theme="light"] .brand-wordmark { color: #13213b; }
+[data-theme="light"] .brand-tagline { color: #435473; }
+
+[data-theme="light"] :is(.card, .article-surface) {
+  background: var(--vvz-surface);
+  border-color: var(--line);
+  box-shadow: var(--shadow2);
+}
+[data-theme="light"] .card:hover { border-color: #b9c9e6; }
+[data-theme="light"] .hero-card::before {
+  background: radial-gradient(560px 285px at 15% 0%, #e1eaff, transparent 76%),
+    radial-gradient(420px 250px at 96% 9%, #eee5ff, transparent 72%);
+}
+[data-theme="light"] :is(.heroImg, .sectorVisual, .work-thumb) {
+  border-color: var(--line);
+  background: var(--vvz-raised);
+}
+
+[data-theme="light"] :is(.btn:not(.btnP), .tag, .proof, .pill, .miniKpi, .langBtn, .demo-flow__status) {
+  border-color: var(--line);
+  background: var(--vvz-raised);
+  color: var(--vvz-text);
+}
+[data-theme="light"] :is(.btn:not(.btnP):hover, .langBtn:hover) {
+  border-color: #a5b8de;
+  background: #e2eaff;
+  color: var(--vvz-link);
+}
+[data-theme="light"] .btnP {
+  background: linear-gradient(135deg, var(--vvz-blue-strong), #6331cf);
+  color: #fff;
+}
+[data-theme="light"] .btnP:hover { filter: brightness(.94); }
+[data-theme="light"] :is(.miniKpi strong, .lbl) { color: var(--vvz-text); }
+[data-theme="light"] .contactAside .ctaList .contact-link .cta-ic { color: var(--vvz-link); }
+[data-theme="light"] :is(.form-required-legend, .field-example) { color: var(--vvz-muted); }
+
+[data-theme="light"]:not([data-vvz-presentation]) :is(input, textarea, select) {
+  color: var(--vvz-text);
+  background: var(--vvz-surface);
+  border-color: #8d9fbd;
+  accent-color: var(--vvz-blue-strong);
+}
+[data-theme="light"]:not([data-vvz-presentation]) :is(input, textarea)::placeholder { color: #526179; opacity: 1; }
+[data-theme="light"]:not([data-vvz-presentation]) :is(input, textarea, select):focus { border-color: var(--vvz-focus); }
+[data-theme="light"] :is(.required-marker, .field-error) { color: var(--vvz-form-error); }
+[data-theme="light"] :is(input, textarea, select)[aria-invalid="true"] { border-color: #b72937; }
+
+[data-theme="light"] footer { border-color: var(--line); }
+[data-theme="light"] :is(.faqwheel, .faq__item, .faqbot, .faqbot__chat, .faqbot__input, .faqbot__btn, .faqbot__chip, .faqwheel__btn) {
+  border-color: var(--line);
+  background: var(--vvz-raised);
+  color: var(--vvz-text);
+}
+[data-theme="light"] :is(.faqbot__msg .faqbot__bubble, .faq__question) { color: var(--vvz-text); }
+[data-theme="light"] .faq__item.is-active { border-color: #a491d0; background: #f1eafb; }
+[data-theme="light"] .faqbot__msg--user .faqbot__bubble { background: #dde8ff; }
+[data-theme="light"] .faqbot__msg--bot .faqbot__bubble { background: var(--vvz-surface); }
+
+[data-theme="light"] :is(.demo-flow__browser, .demo-flow__mock-app, .demo-flow__csv) {
+  background: var(--vvz-surface);
+  border-color: var(--line);
+}
+[data-theme="light"] :is(.demo-flow__browser-bar, .demo-flow__mock-field, .demo-flow__message) {
+  color: var(--vvz-muted);
+  background: var(--vvz-raised);
+  border-color: var(--line);
+}
+[data-theme="light"] .demo-flow__browser-bar span:not(.demo-flow__browser-url) { background: #a0afcc; }
+[data-theme="light"] .demo-flow__browser-bar .demo-flow__browser-url { background: none; }
+[data-theme="light"] :is(.demo-flow__eyebrow, .demo-flow__browser-url, .demo-flow__csv-label, .demo-flow__result-list li, .demo-flow__result-arrow) { color: var(--vvz-muted); }
+[data-theme="light"] :is(.demo-flow__app-top, .demo-flow__mock-title, .demo-flow__telegram-head, .demo-flow__message strong, .demo-flow__csv code) { color: var(--vvz-text); }
+[data-theme="light"] :is(.demo-flow__status.is-done, .demo-flow__result-list li::before) { color: var(--vvz-link); }
+[data-theme="light"] .demo-flow__status.is-current { color: var(--vvz-purple); }
+
+/* Covers keyboard focus even on legacy standalone pages. */
+[data-theme="light"]:not([data-vvz-presentation]) :is(a, button, input, textarea, select, summary):focus-visible {
+  outline: 2px solid var(--vvz-focus);
+  outline-offset: 3px;
+}
