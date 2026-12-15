@@ -191,19 +191,42 @@ section:first-of-type{ padding-top: 26px; }
 .hero-card > *{ position: relative; }
 
 /* ---------- Editorial blog articles ---------- */
-.article-main{
+.c.article-main{
+  width: 100%;
+  max-width: none;
+  padding-inline: clamp(12px, 3vw, 64px);
   padding-top: 22px;
   padding-bottom: 56px;
 }
 .article-surface{
-  max-width: 780px;
+  width: 100%;
+  min-width: 0;
   margin: 0 auto;
-  padding: clamp(30px, 6vw, 76px) clamp(22px, 7vw, 78px);
+  padding: clamp(30px, 4vw, 80px) clamp(16px, 4vw, 80px);
   background: #f8f9fc;
   color: #172033;
+  font-size: 17px;
+  overflow-wrap: anywhere;
   border: 1px solid rgba(255,255,255,.18);
   border-radius: 22px;
   box-shadow: 0 24px 80px rgba(0,0,0,.35);
+}
+.article-surface :is(.article-header, .article-body){
+  max-width: 70ch;
+  margin-inline: auto;
+}
+.article-surface :is(img, picture, video, figure){
+  max-width: 100%;
+}
+.article-surface :is(img, video){
+  height: auto;
+}
+.article-surface figure{
+  margin-inline: 0;
+}
+.article-surface pre{
+  max-width: 100%;
+  overflow-x: auto;
 }
 .article-surface .article-header{
   margin-bottom: 42px;
@@ -251,8 +274,8 @@ section:first-of-type{ padding-top: 26px; }
 }
 .article-surface a:not(.btn):hover{ color: #7048d8; }
 @media (max-width: 640px){
-  .article-main{ padding-top: 12px; padding-bottom: 30px; }
-  .article-surface{ border-radius: 14px; padding: 30px 20px 38px; }
+  .c.article-main{ padding: 12px 0 30px; }
+  .article-surface{ border-radius: 0; border-inline: 0; padding: 30px 16px 38px; font-size: 16px; }
   .article-surface .article-header{ margin-bottom: 30px; }
   .article-surface p{ font-size: 16px; line-height: 1.72; }
   .article-surface h2{ margin-top: 40px; }
