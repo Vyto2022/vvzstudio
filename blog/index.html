@@ -72,6 +72,32 @@
   }
   </script>
   <link rel="stylesheet" href="/css/theme.css">
+  <style>
+    .blog-articles {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+      width: 100%;
+    }
+    .blog-articles > article {
+      width: 100%;
+      min-width: 0;
+      box-sizing: border-box;
+    }
+
+    .blog-article-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .blog-article-footer time {
+      margin-left: auto;
+      font-size: 13px;
+      opacity: .8;
+    }
+  </style>
 </head>
 
 <body id="top">
@@ -112,14 +138,15 @@
     </section>
 
     <section id="articles">
-      <h2>Articles disponibles</h2>
-      <p class="lead">Nos articles portent sur les sites web, le SEO local et l’organisation des demandes pour les entreprises de proximité.</p>
-      <div class="grid3 mt-14">
+      <div class="blog-articles mt-14">
         <article class="card">
           <h3>Quand les demandes se dispersent : reprendre le contrôle sans remplacer tous vos outils.</h3>
           <p>Comment garder un fil clair entre appels, messages, Excel, tâches, responsables et historique sans remplacer les outils qui fonctionnent déjà.</p>
           <p class="note">Article en français</p>
-          <div class="formActions mt-12"><a href="demandes-clients-disperses-entreprise-locale.html">Lire l’article</a></div>
+          <div class="blog-article-footer mt-12">
+            <a href="demandes-clients-disperses-entreprise-locale.html">Lire l’article</a>
+            <time datetime="2026-12-15">Publié le 15/12/2026</time>
+          </div>
         </article>
       </div>
     </section>
