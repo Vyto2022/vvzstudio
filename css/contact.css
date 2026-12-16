@@ -1,0 +1,150 @@
+/* VVZ Studio — shared corporate contact components */
+
+.vvz-contact-page {
+  padding: clamp(24px, 4vw, 48px) 0;
+}
+
+.vvz-contact-intro {
+  text-align: center;
+  padding: clamp(24px, 4vw, 48px);
+  margin-bottom: 20px;
+}
+
+.vvz-contact-intro .brand-emblem {
+  width: 88px;
+  height: 88px;
+  margin: 0 auto 12px;
+}
+
+.vvz-contact-intro h1 {
+  font-size: clamp(26px, 4vw, 38px);
+  color: var(--vvz-text);
+}
+
+.vvz-contact-intro p {
+  max-width: 720px;
+  margin: 12px auto;
+  color: var(--vvz-muted);
+  line-height: 1.7;
+}
+
+.vvz-contact-intro .contact-motto {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--vvz-text);
+}
+
+.vvz-contact-stack {
+  display: grid;
+  gap: 18px;
+}
+
+.vvz-contact-stack .card {
+  padding: clamp(20px, 3vw, 32px);
+  overflow-wrap: anywhere;
+}
+
+.vvz-contact-stack a,
+.vvz-footer-links a,
+.vvz-faq-contact a {
+  color: var(--vvz-link);
+  text-decoration: none;
+}
+
+.vvz-contact-stack a.btnP {
+  color: #fff;
+}
+
+.vvz-contact-stack a:hover,
+.vvz-footer-links a:hover,
+.vvz-faq-contact a:hover {
+  text-decoration: underline;
+}
+
+.vvz-contact-stack #support {
+  scroll-margin-top: 240px;
+}
+
+.vvz-legal-data {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 10px 24px;
+  margin: 18px 0 0;
+  font-size: 15px;
+}
+
+.vvz-legal-data dt {
+  color: var(--vvz-muted);
+}
+
+.vvz-legal-data dd {
+  margin: 0;
+  font-weight: 600;
+  color: var(--vvz-text);
+}
+
+.vvz-faq-contact {
+  margin-top: 24px;
+  padding: 20px 0;
+  border-bottom: 2px solid var(--vvz-violet);
+}
+
+.vvz-faq-contact h3 {
+  font-size: clamp(20px, 2.5vw, 24px);
+  font-weight: 800;
+  color: var(--vvz-text);
+  margin: 0 0 10px;
+}
+
+.vvz-faq-contact p {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--vvz-text);
+}
+
+.vvz-faq-contact a {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.vvz-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-block: 18px;
+  color: var(--vvz-muted);
+  font-size: 14px;
+}
+
+.vvz-footer p {
+  margin: 0;
+}
+
+.vvz-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+#contact .contactGrid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (max-width: 640px) {
+  .vvz-legal-data {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .vvz-legal-data dd {
+    margin-bottom: 10px;
+  }
+
+  .vvz-footer {
+    gap: 10px;
+  }
+}

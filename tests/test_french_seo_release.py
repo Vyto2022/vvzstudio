@@ -70,7 +70,7 @@ class FrenchSeoReleaseTests(unittest.TestCase):
         for target in (LANDING, LEADS, "#automatisation", "#application-metier", "#contact"):
             self.assertIn(target, links)
         self.assertTrue(Page(LANDING).elements("a", href=LEADS))
-        self.assertTrue(Page(LEADS).elements("a", href="/demonstration.html"))
+        self.assertTrue(Page(LEADS).elements("a", href="/presentations/erp-suite/#simulation"))
 
     def test_sitemap_routes_and_aliases(self):
         locs = [
